@@ -13,6 +13,7 @@ from spellcheck_engine import SpellcheckEngine
 from utils import index_from_line_col
 
 x= 9+25
+y=9+81
 class CommentSpellCheckerApp(tb.Window):
     def __init__(self):
         super().__init__(themename="darkly")
